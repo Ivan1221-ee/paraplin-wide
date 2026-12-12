@@ -34,6 +34,7 @@ function configureBooking(form) {
 
 const homeHero = document.querySelector('.compact-hero');
 const homeLink = homeHero ? '' : './';
+const compactScreen = matchMedia("(max-width: 850px)");
 const sections = [
   ['about', 'О нас'],
   ['services', 'Услуги'],
